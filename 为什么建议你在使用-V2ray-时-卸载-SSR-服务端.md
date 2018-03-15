@@ -10,14 +10,14 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;每当国家要开与国家相关的会议时（之前），或者是郭xx直播的时候（之前）
 
 ### 你认为 GFW 对 ssr 是精确识别么？
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;不是，我的观点更倾向于是 基于主动探测的概率性检测，
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;不是，我的观点更倾向于是 基于但不限于主动探测的概率性检测，
 
 ### 为什么建议你在使用 V2ray 时 卸载 SSR 服务端
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;先直接说结论：因为 SSR 确实已经存在被检测出来的概率，并且概率不低，而且和你是否使用它无关（即使你安装了，没有使用它，也会被检测到）并且在此阶段仅使用了 V2ray 标准三件套的服务器完美的避开检测
 
-`1.个人用 SGP Aliyun 4.5美元 200M 使用 SSR 因为被连续 两次 开会被墙跟客服 py 更换过 2 回 ip 后换成 V2ray 三件套，从除夕开始到此刻规避了所有的封禁，并且邻居ip已经被墙（邻居ip通过ping.pe检测确认被墙，并且目前依然处于开机状态）`
+`1.个人用 SGP Aliyun 4.5美元 200M 使用 SSR 因为被连续 两次 开会被墙跟客服 py 更换过 2 回 ip 后换成 V2ray 三件套(本脚本V2.0版本），从除夕开始到此刻规避了所有的封禁，并且邻居ip已经被墙（邻居ip通过ping.pe检测确认被墙，并且目前依然处于开机状态）`
 
-`2.同学用 Cloudcone 仅使用 V2ray 三件套 规避了今年 2 月和今年 3 月的数次封禁（修宪）`
+`2.同学用 Cloudcone 仅使用 V2ray 三件套(本脚本V2.0版本) 规避了今年 2 月和今年 3 月的数次封禁（修宪）`
 > 以下为个人分析过程
 
 **我有很多台 仅配置了V2ray的机器，为什么我只提到了 SGP Aliyun 和别人的 Cloudcone，因为这两个地方是重灾区（我相信大家懂）**
@@ -69,7 +69,46 @@
 
 从目前的情况来看，确实敢，真的，不信邪你就试试！
 
+**哪些是重灾区（想对热门IDC，个人统计，包括但不限于以下内容）**
 
+> **上重灾区买台机器 只开 V2ray 三件套试试（bbr 锐速什么的随意只要不装ssr），实践出真理**
+
+Aliyun SGP | Aliyun HK | Aliyun JP
+
+Vultr JP | Vultr LA 
+
+Linode 
+
+Dediserver Vienna 
+
+Sakura jp 
+
+Cloudgarage jp 
+
+Tsukaeru JP
+
+Kagoya JP 
+
+Cloudcone 
+
+Leaseweb HK 
+
+Gigsgigs HK | Gigsgigs LA 
+
+DGChost LA | DGChost HK 
+
+GCE Taiwan | GCE USA 
+
+DCT-cloud Taiwan
+
+Hinet Taiwan
+
+Gcore KHV(rus)
+
+CloudIPLC 
+
+
+ 
 
 
 
