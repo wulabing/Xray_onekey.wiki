@@ -9,7 +9,7 @@
         ssl_protocols         TLSv1 TLSv1.1 TLSv1.2;
         ssl_ciphers           HIGH:!aNULL:!MD5;
 ```
-4.删除以下内容
+4. 删除以下内容
 ```
     server {
         listen 80;
@@ -17,14 +17,14 @@
         return 301 xxx;
     }
 ```
-5.修改以下内容
+5. 修改以下内容
 
 `listen 443 ssl;`
 为
 `listen 80;`
 
-6.重启nginx `systemctl restart nginx`
+6. 保存 并重启nginx `systemctl restart nginx`
 
-7.查看nginx状态 看看是否启动成功 `systemctl status nginx` 如果启动成功说明配置修改无误，否则请自行排错
+7. 查看nginx状态 看看是否启动成功 `systemctl status nginx` 如果启动成功说明配置修改无误，否则请自行排错
 
 这时就可以配合 cloudflare 嵌套使用了
