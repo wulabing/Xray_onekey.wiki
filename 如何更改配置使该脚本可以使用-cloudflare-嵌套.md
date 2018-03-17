@@ -1,6 +1,6 @@
 * 在浏览本教程前 请简单掌握 vim/nano 等 linux 文本编辑器 的使用方法（一种即可）
 1. 首先你需要在 cloudflare 中开启 websocket 转发，并且开启 SSL、开启HSTS、开启 Always use HTTPS 将 SSL部分，重定向部分/HSTS部分全部交由 cloudflare 接管
-2. 使用编辑器 打开文件 ` /etc/nginx/conf.d/v2ray.conf `（也可以备份一份到root文件夹 `cp /etc/nginx/conf.d/v2ray.conf /root`）
+2. 使用编辑器 打开文件 ` /etc/nginx/conf.d/v2ray.conf `（也可以备份一份到root文件夹 改错了或者是需要恢复的时候复制回来 `cp /etc/nginx/conf.d/v2ray.conf /root`）
 3. 删除以下内容
 ```
         ssl on;
